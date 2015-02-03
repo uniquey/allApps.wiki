@@ -9,5 +9,6 @@
 ### Asserts that a selection matches the given IDs
 `t( testName, selector, [ "array", "of", "ids" ] );`
 > Example:
-`t(``"Check for something"``,`` "//[a]"``, [``"foo"``,`` "baar"``]);`
+`
+t(``"Check for something"``,`` "//[a]"``, [``"foo"``,`` "baar"``]);`
 ***
