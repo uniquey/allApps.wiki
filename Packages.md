@@ -3,7 +3,7 @@
 `q( ... );`
 > Example:
 
-`q(`"main"``,`` "foo"``, ``"bar"``);``
+`q(`"main"``,`` "foo"``, ``"bar"``);`
 
-=> [ div#main, span#foo, input#bar ]`
+`=> [ div#main, span#foo, input#bar ]`
 ***
